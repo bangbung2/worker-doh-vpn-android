@@ -1,0 +1,4 @@
+ d9c3901151692cd890f4a441f84d7c9cdb84540a src/core (heads/main)
+ 9d9ecaeda89b063111def23cce37c4737a5c177d third-part/hev-task-system (5.13.0)
+ 8115cd6150ab32500db3d4d8bd8ad7ec6648534c third-part/lwip (2.2.1.12)
+ 0c82efd10dc67b9e7f159d2c7f5d1dc3c1b5bc11 third-part/yaml (0.2.5.4)

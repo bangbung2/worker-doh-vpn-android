@@ -1,0 +1,2 @@
+27d766581df534daaf43a1bf99776bc55775a3750028a1137810de5428446453  app/src/main/jniLibs/arm64-v8a/libhev-socks5-tunnel.so
+aef08316ce78a2c65555fad358c76e8ae7249c6e9fd5f049a775c2a1a7e5c744  app/src/main/jniLibs/armeabi-v7a/libhev-socks5-tunnel.so

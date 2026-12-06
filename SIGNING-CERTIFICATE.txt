@@ -1,0 +1,4 @@
+Worker DoH VPN v0.1.1
+Package: id.worker.dohvpn
+Signer certificate SHA-256: 9218dab867acf192317ff1e1226e39a6f18e2ec5fd2a35074a7ee6b963454e08
+Private keystore/password are stored separately and are NOT included in source ZIP.
